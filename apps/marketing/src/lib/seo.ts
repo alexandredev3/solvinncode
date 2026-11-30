@@ -1,17 +1,6 @@
-import { ANDROID_PLAY_STORE_URL, GITHUB_REPOSITORY_URL, IOS_APP_STORE_URL } from "./site";
-
 export const SITE_ORIGIN = "https://t3.codes";
-export const SITE_NAME = "T3 Code";
+export const SITE_NAME = "Solvinn Code";
 export const SITE_TAGLINE = "The open-source control plane for coding agents";
-
-// The canonical set of official properties. Search engines and AI answer engines read `sameAs`
-// to tie an entity to its real homes, which is the signal a look-alike domain cannot copy.
-export const OFFICIAL_PROFILES = [
-  GITHUB_REPOSITORY_URL,
-  IOS_APP_STORE_URL,
-  ANDROID_PLAY_STORE_URL,
-  "https://discord.gg/jn4EGJjrvv",
-] as const;
 
 export type JsonLd = Record<string, unknown>;
 
@@ -27,7 +16,6 @@ export const organizationJsonLd = (): JsonLd => ({
   name: "T3 Tools Inc",
   url: SITE_ORIGIN,
   logo: absoluteUrl("/apple-touch-icon.png"),
-  sameAs: ["https://github.com/pingdotgg"],
 });
 
 export const websiteJsonLd = (): JsonLd => ({
@@ -46,12 +34,11 @@ export const softwareJsonLd = (description: string): JsonLd => ({
   url: SITE_ORIGIN,
   downloadUrl: absoluteUrl("/download"),
   applicationCategory: "DeveloperApplication",
-  operatingSystem: "macOS, Windows, Linux, iOS, Android",
+  operatingSystem: "macOS, Windows, Linux",
   license: "https://opensource.org/license/mit",
   isAccessibleForFree: true,
   offers: { "@type": "Offer", price: "0", priceCurrency: "USD" },
   publisher: { "@id": ORGANIZATION_ID },
-  sameAs: [...OFFICIAL_PROFILES],
 });
 
 export const breadcrumbJsonLd = (items: ReadonlyArray<{ name: string; path: string }>): JsonLd => ({

@@ -1,7 +1,6 @@
-# T3 Code Mobile
+# Solvinn Code Mobile
 
-> [!NOTE]
-> To install the released app from the App Store or Google Play, see [Mobile app](../../docs/user/install.md#mobile-app). This guide covers building it from source.
+This guide covers building the app from source.
 
 ## Quickstart
 
@@ -10,9 +9,9 @@
 
 This app has three variants:
 
-- `development`: Expo dev client, installable side-by-side as `T3 Code Dev`
-- `preview`: persistent internal preview build, installable side-by-side as `T3 Code Preview`
-- `production`: store/release build as `T3 Code`
+- `development`: Expo dev client, installable side-by-side as `Solvinn Code Dev`
+- `preview`: persistent internal preview build, installable side-by-side as `Solvinn Code Preview`
+- `production`: store/release build as `Solvinn Code`
 
 Run commands from `apps/mobile`.
 
