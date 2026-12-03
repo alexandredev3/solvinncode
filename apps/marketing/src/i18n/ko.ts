@@ -5,8 +5,9 @@ export const ko: Messages = {
     defaultTitle: "Solvinn Code",
     defaultDescription: "Solvinn Code. 코딩 에이전트를 위한 오픈 소스 컨트롤 플레인.",
     socialImageAlt:
-      "Solvinn Code: 코딩 에이전트를 위한 오픈 소스 컨트롤 플레인. Claude Code, Codex, Cursor, OpenCode, Grok, Antigravity 지원.",
+      "Solvinn Code: 코딩 에이전트를 위한 오픈 소스 컨트롤 플레인. Claude Code, Codex, OpenCode, Grok Build, Antigravity 지원.",
     homeLabel: "Solvinn Code 홈",
+    docs: "문서",
     download: "다운로드",
     language: "언어",
     mitLicensed: "MIT 라이선스",
@@ -19,7 +20,7 @@ export const ko: Messages = {
     description: "Solvinn Code. 코딩 에이전트를 위한 오픈 소스 컨트롤 플레인.",
     heroTitle: ["코딩 에이전트를 위한", "오픈 소스", "컨트롤 플레인."],
     heroSub:
-      "Claude Code, Codex, Antigravity, OpenCode, Cursor, Grok을 한 화면에서 오케스트레이션하세요. 구독은 쓰던 그대로. 통째로 포크하세요.",
+      "Claude Code, Codex, Antigravity, OpenCode, Grok Build를 한 화면에서 오케스트레이션하세요. 구독은 쓰던 그대로. 통째로 포크하세요.",
     downloadForMac: "macOS용 다운로드",
     downloadForWindows: "Windows용 다운로드",
     downloadForLinux: "Linux용 다운로드",
@@ -27,7 +28,7 @@ export const ko: Messages = {
       "하나의 스레드에서 Claude, Codex, Muse, Gemini 서브에이전트를 실행 중인 Solvinn Code",
     harnessTitle: "쓰던 구독 그대로",
     harnessBody:
-      "Solvinn Code는 토큰을 재판매하지 않습니다. 이미 쓰고 있는 계정으로 Claude Code, Codex, Antigravity, OpenCode, Cursor, Grok을 연결하세요. 오케스트레이션은 저희가, 요금제는 그대로.",
+      "Solvinn Code는 토큰을 재판매하지 않습니다. 이미 쓰고 있는 계정으로 Claude Code, Codex, Antigravity, OpenCode, Grok Build를 연결하세요. 오케스트레이션은 저희가, 요금제는 그대로.",
     googleSignIn: "Google 로그인",
     harnessPoints: [
       "키 재판매 없음. 사용량 한도 없음.",

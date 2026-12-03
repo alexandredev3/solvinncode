@@ -6,8 +6,9 @@ export const ptBR: Messages = {
     defaultDescription:
       "Solvinn Code. O painel de controle open source para agentes de programação.",
     socialImageAlt:
-      "Solvinn Code: o painel de controle open source para agentes de programação, com Claude Code, Codex, Cursor, OpenCode, Grok e Antigravity.",
+      "Solvinn Code: o painel de controle open source para agentes de programação, com Claude Code, Codex, OpenCode, Grok Build e Antigravity.",
     homeLabel: "Página inicial do Solvinn Code",
+    docs: "Docs",
     download: "Baixar",
     language: "Idioma",
     mitLicensed: "Licença MIT",
@@ -20,7 +21,7 @@ export const ptBR: Messages = {
     description: "Solvinn Code. O painel de controle open source para agentes de programação.",
     heroTitle: ["O painel de controle", "open source para", "agentes de código."],
     heroSub:
-      "Orquestre Claude Code, Codex, Antigravity, OpenCode, Cursor e Grok em um só lugar. Use a sua própria assinatura. Faça um fork do projeto inteiro.",
+      "Orquestre Claude Code, Codex, Antigravity, OpenCode, Grok Build em um só lugar. Use a sua própria assinatura. Faça um fork do projeto inteiro.",
     downloadForMac: "Baixar para macOS",
     downloadForWindows: "Baixar para Windows",
     downloadForLinux: "Baixar para Linux",
@@ -28,7 +29,7 @@ export const ptBR: Messages = {
       "Solvinn Code executando subagentes do Claude, Codex, Muse e Gemini em uma mesma thread",
     harnessTitle: "Traga sua própria assinatura",
     harnessBody:
-      "O Solvinn Code não revende tokens. Conecte Claude Code, Codex, Antigravity, OpenCode, Cursor ou Grok com as credenciais que você já tem. Nós orquestramos, você mantém seu plano.",
+      "O Solvinn Code não revende tokens. Conecte Claude Code, Codex, Antigravity, OpenCode ou Grok Build com as credenciais que você já tem. Nós orquestramos, você mantém seu plano.",
     googleSignIn: "Login com Google",
     harnessPoints: [
       "Sem revenda de chaves. Sem limite de cota.",

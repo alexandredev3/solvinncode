@@ -5,8 +5,9 @@ export const ja: Messages = {
     defaultTitle: "Solvinn Code",
     defaultDescription: "Solvinn Code。オープンソースのコーディングエージェント制御プレーン。",
     socialImageAlt:
-      "Solvinn Code：オープンソースのコーディングエージェント制御プレーン。Claude Code、Codex、Cursor、OpenCode、Grok、Antigravity に対応。",
+      "Solvinn Code：オープンソースのコーディングエージェント制御プレーン。Claude Code、Codex、OpenCode、Grok Build、Antigravity に対応。",
     homeLabel: "Solvinn Code ホーム",
+    docs: "ドキュメント",
     download: "ダウンロード",
     language: "言語",
     mitLicensed: "MIT ライセンス",
@@ -19,7 +20,7 @@ export const ja: Messages = {
     description: "Solvinn Code。オープンソースのコーディングエージェント制御プレーン。",
     heroTitle: ["オープンソースの", "コーディングエージェント", "制御プレーン。"],
     heroSub:
-      "Claude Code、Codex、Antigravity、OpenCode、Cursor、Grok をひとつの画面からオーケストレーション。サブスクリプションは手持ちのものをそのまま。まるごとフォークも自由です。",
+      "Claude Code、Codex、Antigravity、OpenCode、Grok Build をひとつの画面からオーケストレーション。サブスクリプションは手持ちのものをそのまま。まるごとフォークも自由です。",
     downloadForMac: "macOS 版をダウンロード",
     downloadForWindows: "Windows 版をダウンロード",
     downloadForLinux: "Linux 版をダウンロード",
@@ -27,7 +28,7 @@ export const ja: Messages = {
       "ひとつのスレッドで Claude、Codex、Muse、Gemini のサブエージェントを動かす Solvinn Code",
     harnessTitle: "サブスクは持ち込みで",
     harnessBody:
-      "Solvinn Code はトークンの上乗せ販売を行いません。すでにお持ちの認証情報で、Claude Code、Codex、Antigravity、OpenCode、Cursor、Grok をつなぐだけ。Solvinn Code は制御プレーンのみを提供。プランは今のままで。",
+      "Solvinn Code はトークンの上乗せ販売を行いません。すでにお持ちの認証情報で、Claude Code、Codex、Antigravity、OpenCode、Grok Build をつなぐだけ。Solvinn Code は制御プレーンのみを提供。プランは今のままで。",
     googleSignIn: "Google でサインイン",
     harnessPoints: [
       "キーの再販なし。使用量の上限なし。",

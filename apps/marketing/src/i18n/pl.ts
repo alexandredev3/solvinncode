@@ -7,8 +7,9 @@ export const pl: Messages = {
     defaultDescription:
       "Solvinn Code. Open source'owa płaszczyzna sterowania dla agentów kodujących.",
     socialImageAlt:
-      "Solvinn Code: open source'owa płaszczyzna sterowania dla agentów kodujących, z Claude Code, Codex, Cursor, OpenCode, Grok i Antigravity.",
+      "Solvinn Code: open source'owa płaszczyzna sterowania dla agentów kodujących, z Claude Code, Codex, OpenCode, Grok Build i Antigravity.",
     homeLabel: "Strona główna Solvinn Code",
+    docs: "Dokumentacja",
     download: "Pobierz",
     language: "Język",
     mitLicensed: "Licencja MIT",
@@ -21,7 +22,7 @@ export const pl: Messages = {
     description: "Solvinn Code. Open source'owa płaszczyzna sterowania dla agentów kodujących.",
     heroTitle: ["Open source'owa", "płaszczyzna sterowania", "dla agentów kodujących."],
     heroSub:
-      "Orkiestruj Claude Code, Codex, Antigravity, OpenCode, Cursor i Grok z jednego miejsca. Używaj własnej subskrypcji. Sforkuj całość.",
+      "Orkiestruj Claude Code, Codex, Antigravity, OpenCode, Grok Build z jednego miejsca. Używaj własnej subskrypcji. Sforkuj całość.",
     downloadForMac: "Pobierz na macOS",
     downloadForWindows: "Pobierz na Windows",
     downloadForLinux: "Pobierz na Linuksa",
@@ -29,7 +30,7 @@ export const pl: Messages = {
       "Solvinn Code uruchamiający subagenty Claude, Codex, Muse i Gemini w jednym wątku",
     harnessTitle: "Przynieś własną subskrypcję",
     harnessBody:
-      "Solvinn Code nie odsprzedaje tokenów. Podłącz Claude Code, Codex, Antigravity, OpenCode, Cursor lub Grok z danymi uwierzytelniającymi, które już masz. My nimi orkiestrujemy, a Ty zachowujesz swój plan.",
+      "Solvinn Code nie odsprzedaje tokenów. Podłącz Claude Code, Codex, Antigravity, OpenCode lub Grok Build z danymi uwierzytelniającymi, które już masz. My nimi orkiestrujemy, a Ty zachowujesz swój plan.",
     googleSignIn: "Logowanie Google",
     harnessPoints: [
       "Bez odsprzedaży kluczy. Bez limitów.",

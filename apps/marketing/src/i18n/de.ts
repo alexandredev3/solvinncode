@@ -5,8 +5,9 @@ export const de: Messages = {
     defaultTitle: "Solvinn Code",
     defaultDescription: "Solvinn Code. Die Open-Source-Steuerzentrale für Coding-Agenten.",
     socialImageAlt:
-      "Solvinn Code: die Open-Source-Steuerzentrale für Coding-Agenten, mit Claude Code, Codex, Cursor, OpenCode, Grok und Antigravity.",
+      "Solvinn Code: die Open-Source-Steuerzentrale für Coding-Agenten, mit Claude Code, Codex, OpenCode, Grok Build und Antigravity.",
     homeLabel: "Startseite von Solvinn Code",
+    docs: "Doku",
     download: "Download",
     language: "Sprache",
     mitLicensed: "MIT-lizenziert",
@@ -19,7 +20,7 @@ export const de: Messages = {
     description: "Solvinn Code. Die Open-Source-Steuerzentrale für Coding-Agenten.",
     heroTitle: ["Die Open-Source-", "Steuerzentrale", "für Coding-Agenten."],
     heroSub:
-      "Steuere Claude Code, Codex, Antigravity, OpenCode, Cursor und Grok von einer Oberfläche aus. Nutze dein eigenes Abo. Forke das ganze Ding.",
+      "Steuere Claude Code, Codex, Antigravity, OpenCode, Grok Build von einer Oberfläche aus. Nutze dein eigenes Abo. Forke das ganze Ding.",
     downloadForMac: "Für macOS herunterladen",
     downloadForWindows: "Für Windows herunterladen",
     downloadForLinux: "Für Linux herunterladen",
@@ -27,7 +28,7 @@ export const de: Messages = {
       "Solvinn Code führt Subagenten von Claude, Codex, Muse und Gemini in einem Thread aus",
     harnessTitle: "Bring dein eigenes Abo mit",
     harnessBody:
-      "Solvinn Code verkauft keine Tokens weiter. Verbinde Claude Code, Codex, Antigravity, OpenCode, Cursor oder Grok mit den Zugangsdaten, die du schon hast. Wir orchestrieren sie, du behältst dein Abo.",
+      "Solvinn Code verkauft keine Tokens weiter. Verbinde Claude Code, Codex, Antigravity, OpenCode oder Grok Build mit den Zugangsdaten, die du schon hast. Wir orchestrieren sie, du behältst dein Abo.",
     googleSignIn: "Google-Anmeldung",
     harnessPoints: [
       "Keine weiterverkauften Keys. Keine Kontingentgrenzen.",

@@ -5,8 +5,9 @@ export const zh: Messages = {
     defaultTitle: "Solvinn Code",
     defaultDescription: "Solvinn Code：面向编程智能体的开源控制中心。",
     socialImageAlt:
-      "Solvinn Code：面向编程智能体的开源控制中心，支持 Claude Code、Codex、Cursor、OpenCode、Grok 和 Antigravity。",
+      "Solvinn Code：面向编程智能体的开源控制中心，支持 Claude Code、Codex、OpenCode、Grok Build 和 Antigravity。",
     homeLabel: "Solvinn Code 首页",
+    docs: "文档",
     download: "下载",
     language: "语言",
     mitLicensed: "MIT 许可证",
@@ -19,14 +20,14 @@ export const zh: Messages = {
     description: "Solvinn Code：面向编程智能体的开源控制中心。",
     heroTitle: ["开源的", "编程智能体", "控制中心。"],
     heroSub:
-      "在同一个界面里调度 Claude Code、Codex、Antigravity、OpenCode、Cursor 和 Grok。用你自己的订阅。整个项目都可以 fork。",
+      "在同一个界面里调度 Claude Code、Codex、Antigravity、OpenCode、Grok Build。用你自己的订阅。整个项目都可以 fork。",
     downloadForMac: "下载 macOS 版",
     downloadForWindows: "下载 Windows 版",
     downloadForLinux: "下载 Linux 版",
     screenshotAlt: "Solvinn Code 在同一个线程中运行 Claude、Codex、Muse 和 Gemini 子智能体",
     harnessTitle: "自带订阅",
     harnessBody:
-      "Solvinn Code 不转售 token。用你现有的凭据接入 Claude Code、Codex、Antigravity、OpenCode、Cursor 或 Grok。我们负责调度，你的套餐还是你的。",
+      "Solvinn Code 不转售 token。用你现有的凭据接入 Claude Code、Codex、Antigravity、OpenCode、Grok Build。我们负责调度，你的套餐还是你的。",
     googleSignIn: "Google 登录",
     harnessPoints: [
       "不转售密钥，不设额度上限。",

@@ -5,8 +5,9 @@ export const ru: Messages = {
     defaultTitle: "Solvinn Code",
     defaultDescription: "Solvinn Code. Открытый пульт управления ИИ-агентами для программирования.",
     socialImageAlt:
-      "Solvinn Code: открытый пульт управления ИИ-агентами для программирования. Claude Code, Codex, Cursor, OpenCode, Grok и Antigravity.",
+      "Solvinn Code: открытый пульт управления ИИ-агентами для программирования. Claude Code, Codex, OpenCode, Grok Build и Antigravity.",
     homeLabel: "Главная страница Solvinn Code",
+    docs: "Документация",
     download: "Скачать",
     language: "Язык",
     mitLicensed: "Лицензия MIT",
@@ -19,14 +20,14 @@ export const ru: Messages = {
     description: "Solvinn Code. Открытый пульт управления ИИ-агентами для программирования.",
     heroTitle: ["Открытый пульт", "управления", "ИИ-агентами для кода."],
     heroSub:
-      "Управляйте Claude Code, Codex, Antigravity, OpenCode, Cursor и Grok из одного окна. Пользуйтесь своей подпиской. Форкайте всё целиком.",
+      "Управляйте Claude Code, Codex, Antigravity, OpenCode и Grok Build из одного окна. Пользуйтесь своей подпиской. Форкайте всё целиком.",
     downloadForMac: "Скачать для macOS",
     downloadForWindows: "Скачать для Windows",
     downloadForLinux: "Скачать для Linux",
     screenshotAlt: "Solvinn Code запускает субагентов Claude, Codex, Muse и Gemini в одном треде",
     harnessTitle: "Со своей подпиской",
     harnessBody:
-      "Solvinn Code не перепродаёт токены. Подключайте Claude Code, Codex, Antigravity, OpenCode, Cursor или Grok с учётными данными, которые у вас уже есть. Мы управляем агентами, тариф остаётся вашим.",
+      "Solvinn Code не перепродаёт токены. Подключайте Claude Code, Codex, Antigravity, OpenCode или Grok Build с учётными данными, которые у вас уже есть. Мы управляем агентами, тариф остаётся вашим.",
     googleSignIn: "Вход через Google",
     harnessPoints: [
       "Никакой перепродажи ключей. Никаких лимитов.",

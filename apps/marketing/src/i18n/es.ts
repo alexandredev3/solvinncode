@@ -6,8 +6,9 @@ export const es: Messages = {
     defaultDescription:
       "Solvinn Code. El panel de control de código abierto para agentes de programación.",
     socialImageAlt:
-      "Solvinn Code: el panel de control de código abierto para agentes de programación, con Claude Code, Codex, Cursor, OpenCode, Grok y Antigravity.",
+      "Solvinn Code: el panel de control de código abierto para agentes de programación, con Claude Code, Codex, OpenCode, Grok Build y Antigravity.",
     homeLabel: "Inicio de Solvinn Code",
+    docs: "Docs",
     download: "Descargar",
     language: "Idioma",
     mitLicensed: "Licencia MIT",
@@ -21,7 +22,7 @@ export const es: Messages = {
       "Solvinn Code. El panel de control de código abierto para agentes de programación.",
     heroTitle: ["El panel de control", "de código abierto", "para agentes de código."],
     heroSub:
-      "Orquesta Claude Code, Codex, Antigravity, OpenCode, Cursor y Grok desde un solo lugar. Usa tu propia suscripción. Haz un fork del proyecto entero.",
+      "Orquesta Claude Code, Codex, Antigravity, OpenCode, Grok Build desde un solo lugar. Usa tu propia suscripción. Haz un fork del proyecto entero.",
     downloadForMac: "Descargar para macOS",
     downloadForWindows: "Descargar para Windows",
     downloadForLinux: "Descargar para Linux",
@@ -29,7 +30,7 @@ export const es: Messages = {
       "Solvinn Code ejecutando subagentes de Claude, Codex, Muse y Gemini en un mismo hilo",
     harnessTitle: "Trae tu propia suscripción",
     harnessBody:
-      "Solvinn Code no revende tokens. Conecta Claude Code, Codex, Antigravity, OpenCode, Cursor o Grok con las credenciales que ya tienes. Nosotros los orquestamos, tú conservas tu plan.",
+      "Solvinn Code no revende tokens. Conecta Claude Code, Codex, Antigravity, OpenCode o Grok Build con las credenciales que ya tienes. Nosotros los orquestamos, tú conservas tu plan.",
     googleSignIn: "Inicio de sesión con Google",
     harnessPoints: [
       "Sin venta de claves. Sin límites de cuota.",

@@ -5,8 +5,9 @@ export const fr: Messages = {
     defaultTitle: "Solvinn Code",
     defaultDescription: "Solvinn Code. Le poste de pilotage open source pour agents de codage.",
     socialImageAlt:
-      "Solvinn Code : le poste de pilotage open source pour agents de codage, avec Claude Code, Codex, Cursor, OpenCode, Grok et Antigravity.",
+      "Solvinn Code : le poste de pilotage open source pour agents de codage, avec Claude Code, Codex, OpenCode, Grok Build et Antigravity.",
     homeLabel: "Accueil Solvinn Code",
+    docs: "Docs",
     download: "Télécharger",
     language: "Langue",
     mitLicensed: "Licence MIT",
@@ -19,7 +20,7 @@ export const fr: Messages = {
     description: "Solvinn Code. Le poste de pilotage open source pour agents de codage.",
     heroTitle: ["Le poste de pilotage", "open source", "pour agents de codage."],
     heroSub:
-      "Orchestrez Claude Code, Codex, Antigravity, OpenCode, Cursor et Grok depuis une seule interface. Utilisez votre propre abonnement. Forkez tout le projet.",
+      "Orchestrez Claude Code, Codex, Antigravity, OpenCode, Grok Build depuis une seule interface. Utilisez votre propre abonnement. Forkez tout le projet.",
     downloadForMac: "Télécharger pour macOS",
     downloadForWindows: "Télécharger pour Windows",
     downloadForLinux: "Télécharger pour Linux",
@@ -27,7 +28,7 @@ export const fr: Messages = {
       "Solvinn Code exécutant des sous-agents Claude, Codex, Muse et Gemini dans un même fil",
     harnessTitle: "Apportez votre abonnement",
     harnessBody:
-      "Solvinn Code ne revend pas de tokens. Branchez Claude Code, Codex, Antigravity, OpenCode, Cursor ou Grok avec les identifiants que vous avez déjà. Nous les orchestrons, vous gardez votre abonnement.",
+      "Solvinn Code ne revend pas de tokens. Branchez Claude Code, Codex, Antigravity, OpenCode ou Grok Build avec les identifiants que vous avez déjà. Nous les orchestrons, vous gardez votre abonnement.",
     googleSignIn: "Connexion Google",
     harnessPoints: [
       "Aucune clé revendue. Aucun quota imposé.",
